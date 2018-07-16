@@ -1,31 +1,31 @@
-1. RidiOAuth2 객체를 생성합니다.
+1. TokenManager 객체를 생성합니다.
 ```
-   var ridiOAuth2 = RidiOAuth2()
+   var tokenManager = TokenManager()
 ```
 
 2. 개발 서버를 사용할 것이라면, `useDevMode`값을 `true`로 설정합니다. (기본값은 `false`입니다.)
 ```
-   ridiOAuth2.useDevMode = true
+   tokenManager.useDevMode = true
 ```
 
 3. 로그인한 이후의 session 값을 설정합니다.
 ```
-   ridiOAuth2.setSessionId(session값)
+   tokenManager.setSessionId(session값)
 ```
 
 4. 모바일 기기내에 토큰 파일을 저장할 위치를 설정합니다. (tokenFile) 
 ```
-   ridiOAuth2.tokenFile = File(저장할 위치)
+   tokenManager.tokenFile = File(저장할 위치)
 ```
 
 5. clientId 값을 설정합니다.
 ```
-   ridiOAuth2.clientId = 전달받은 client Id
+   tokenManager.clientId = 전달받은 client Id
 ```
 
 4,5 과정 생략시 라이브러리 내에서 `IllegalStateException`을 발생시킵니다.
 
 6. 마지막으로, 토큰을 발급하기 위해서 `getAccessToken`을 호출합니다.
 ```
-   ridiOAuth2.getAccessToken(redirectUri)
+   tokenManager.getAccessToken(redirectUri)
 ```
