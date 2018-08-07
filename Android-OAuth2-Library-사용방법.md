@@ -10,7 +10,7 @@
 
 3. 로그인한 이후의 session 값을 설정합니다.
 ```
-   tokenManager.setSessionId(session값)
+   tokenManager.sessionId = session값
 ```
 
 4. 모바일 기기내에 토큰 파일을 저장할 위치를 설정합니다. (tokenFile) 
@@ -28,4 +28,9 @@
 6. 마지막으로, 토큰을 발급하기 위해서 `getAccessToken`을 호출합니다.
 ```
    tokenManager.getAccessToken(redirectUri)
+```
+
++) 토큰을 암호화하여 저장하고 싶다면, tokenEncryptionKey 에 암호화 키를 설정해 줍니다.
+```
+   tokenManager.tokenEncryptionKey = "암호화 키값"
 ```
